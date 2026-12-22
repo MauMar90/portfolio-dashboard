@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-21T23:29:22.146Z",
+  "generated_at": "2026-12-22T21:50:47.874Z",
   "entries": {
     "IE00B4L5Y983": {
       "ticker": "SWDA.MI",
-      "close": 127.69999694824219,
+      "close": 130.27000427246094,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:21.716Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.432Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "IE00BTJRMP35": {
       "ticker": "XMME.MI",
-      "close": 75.64399719238281,
+      "close": 74.61199951171875,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:21.770Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.493Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "IE00B53QG562": {
       "ticker": "CSEMU.MI",
-      "close": 237.30999755859375,
+      "close": 241.97999572753906,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:21.837Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.542Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "LU1781541252": {
       "ticker": "LCJP.MI",
-      "close": 22.8700008392334,
+      "close": 23.235000610351562,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:21.886Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.592Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "LU0290358497": {
       "ticker": "XEON.MI",
-      "close": 151.1479034423828,
+      "close": 151.1999969482422,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:21.931Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.642Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "LU0290357176": {
       "ticker": "X57E.MI",
-      "close": 233.88999938964844,
+      "close": 233.1999969482422,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:21.976Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.706Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -67,17 +67,17 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:22.055Z",
+      "fetched_at": "2026-12-22T21:50:47.755Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "IE0006WW1TQ4": {
       "ticker": "EXUS.MI",
-      "close": 39.70000076293945,
+      "close": 40.505001068115234,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:22.098Z",
+      "session_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:50:47.810Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -87,7 +87,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-17",
-      "fetched_at": "2026-12-21T23:29:22.146Z",
+      "fetched_at": "2026-12-22T21:50:47.874Z",
       "source": "yahoo_chart",
       "status": "ok"
     }
