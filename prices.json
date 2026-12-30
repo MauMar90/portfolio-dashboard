@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:37:38.607Z",
+  "generated_at": "2026-12-30T23:53:29.130Z",
   "entries": {
     "IE00B4L5Y983": {
       "ticker": "SWDA.MI",
@@ -7,7 +7,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.262Z",
+      "fetched_at": "2026-12-30T23:53:28.640Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -17,7 +17,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.321Z",
+      "fetched_at": "2026-12-30T23:53:28.704Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -27,7 +27,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.357Z",
+      "fetched_at": "2026-12-30T23:53:28.759Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -37,7 +37,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.395Z",
+      "fetched_at": "2026-12-30T23:53:28.807Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -47,7 +47,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.430Z",
+      "fetched_at": "2026-12-30T23:53:28.858Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -57,7 +57,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.468Z",
+      "fetched_at": "2026-12-30T23:53:28.943Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -67,7 +67,7 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.539Z",
+      "fetched_at": "2026-12-30T23:53:29.033Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
@@ -77,17 +77,17 @@
       "currency": "EUR",
       "exchange": "MIL",
       "session_date": "2026-12-29",
-      "fetched_at": "2026-12-29T22:37:38.574Z",
+      "fetched_at": "2026-12-30T23:53:29.082Z",
       "source": "yahoo_chart",
       "status": "ok"
     },
     "FR0013416716": {
       "ticker": "GOLD.MI",
-      "close": 133.1300048828125,
+      "close": 132.39999389648438,
       "currency": "EUR",
       "exchange": "MIL",
-      "session_date": "2026-12-28",
-      "fetched_at": "2026-12-29T22:37:38.607Z",
+      "session_date": "2026-12-29",
+      "fetched_at": "2026-12-30T23:53:29.130Z",
       "source": "yahoo_chart",
       "status": "ok"
     }
